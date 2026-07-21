@@ -1,0 +1,38 @@
+        <a class="button" href="https://www.google.com/maps/dir/?api=1&amp;origin=Wild%20Kea%20Lodge%20Franz%20Josef%209%20Cron%20Street&amp;destination=Heartland%20Hotel%20Haast&amp;travelmode=driving&amp;waypoints=Lake%20Matheson%20Car%20Park|Fox%20Glacier%20Store%2040%20Main%20Road%20Fox%20Glacier|Bruce%20Bay%20New%20Zealand|Knights%20Point%20Lookout%20New%20Zealand|Ship%20Creek%20Tauparikaka%20New%20Zealand|Haast%20Beach%20New%20Zealand" target="_blank" rel="noopener noreferrer">開啟 Google Maps</a>
+      </div>
+    </section>
+
+    <section id="timeline">
+      <h2>三、詳細時間軸（完整執行版）</h2>
+      <div class="timeline-wrap">
+    <article class="timeline-card" id="stop-1">
+      <div class="timeline-head">
+        <div class="time-block"><span class="eyebrow">時間</span><strong>08:45–09:50</strong></div>
+        <div class="activity-block"><span class="eyebrow">行程</span><h3>起床、早餐、整理及退房</h3></div>
+        <div class="drive-block"><span class="eyebrow">車程／距離</span><div>—</div></div>
+      </div>
+      <div class="timeline-body">
+        <div class="detail-row"><span class="detail-label">硬節點：</span><span>08:45起床；09:35前完成早餐與主要打包，09:50辦理退房，最晚10:00駛離。不要因拍照、整理行李或臨時採買拖過10:00。</span></div><div class="detail-row"><span class="detail-label">退房檢查：</span><span>依序查看充電器、插座、冰箱、浴室、床下與停車位周邊；把當天會用的雨衣、保暖層、飲水、乾糧及行動電源放在可直接拿到的位置，不要全部塞進行李箱底部。</span></div><div class="detail-row"><span class="detail-label">出發前：</span><span>確認離線地圖已下載、手機與行動電源有電、油量足以完成偏遠路段；查看降雨雷達與 NZTA 路況。若雨勢明顯加強，先維持 Lake Matheson 與住宿硬節點，下午海岸停點再依序縮減。</span></div>
+        <div class="map-row"><span class="detail-label">地圖：</span><span class="link-wrap"><a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Wild%20Kea%20Lodge%20Franz%20Josef%209%20Cron%20Street" target="_blank" rel="noopener noreferrer">Wild Kea Lodge</a><a class="map-link" href="https://www.journeys.nzta.govt.nz/highway-conditions" target="_blank" rel="noopener noreferrer">NZTA路況</a></span></div>
+      </div>
+    </article>
+    
+    <article class="timeline-card" id="stop-2">
+      <div class="timeline-head">
+        <div class="time-block"><span class="eyebrow">時間</span><strong>09:50–10:25</strong></div>
+        <div class="activity-block"><span class="eyebrow">行程</span><h3>Franz Josef → Lake Matheson Car Park</h3></div>
+        <div class="drive-block"><span class="eyebrow">車程／距離</span><div>約30–35分<br>28–31 km</div></div>
+      </div>
+      <div class="timeline-body">
+        <div class="detail-row"><span class="detail-label">路線：</span><span>由 Franz Josef 沿 SH6 向南，進入 Fox Glacier 後轉 Cook Flat Road，再接 Lake Matheson Road 前往官方停車場。雨天彎道與單線橋減速，對向已有車進橋時在標線前等候。</span></div><div class="detail-row"><span class="detail-label">駕駛策略：</span><span>山景若在途中露出，不要在無停車空間的路肩急停；只使用正式觀景或停車區。抵達後先把雨衣、相機與飲水帶下車，避免走到步道入口才返回拿取。</span></div><div class="detail-row"><span class="detail-label">時間控制：</span><span>10:25以前入場。若實際抵達已晚於10:35，Lake Matheson 改為 Jetty Viewpoint 短線，確保中午仍可回 Fox Glacier。</span></div>
+        <div class="map-row"><span class="detail-label">地圖：</span><span class="link-wrap"><a class="map-link" href="https://www.google.com/maps/dir/?api=1&amp;origin=Wild%20Kea%20Lodge%20Franz%20Josef%209%20Cron%20Street&amp;destination=Lake%20Matheson%20Car%20Park&amp;travelmode=driving" target="_blank" rel="noopener noreferrer">行車導航</a><a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Lake%20Matheson%20Car%20Park" target="_blank" rel="noopener noreferrer">停車場</a></span></div>
+      </div>
+    </article>
+    
+    <article class="timeline-card" id="stop-3">
+      <div class="timeline-head">
+        <div class="time-block"><span class="eyebrow">時間</span><strong>10:25–11:55</strong></div>
+        <div class="activity-block"><span class="eyebrow">行程</span><h3>Lake Matheson／馬森湖</h3></div>
+        <div class="drive-block"><span class="eyebrow">車程／距離</span><div>步行約1–1.5小時<br>環線約4.4 km</div></div>
+      </div>
+      <div class="timeline-body">
