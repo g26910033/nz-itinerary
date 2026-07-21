@@ -1,0 +1,36 @@
+        <div class="detail-row"><span class="detail-label">今日重點：</span><span>這是本日最重要的 Aoraki／Mount Cook 與 Mount Tasman 免費觀景點。進入步道後先前往 Jetty Viewpoint；只要山峰露出或湖面短暫無風，就先完成主要照片，不要預設稍後會更清楚。</span></div><div class="detail-row"><span class="detail-label">完整走法：</span><span>天候穩定、步道不過度濕滑且10:40前已完成 Jetty Viewpoint 拍攝時，可繼續走 View of Views／Reflection Island 並完成約4.4 km環線；行走時保持一般速度，不為單一角度停留過久。</span></div><div class="detail-row"><span class="detail-label">縮短走法：</span><span>低雲遮山、持續下雨、湖面強風或實際抵達偏晚時，只走 Jetty Viewpoint 往返。雲層沒有明顯移動時最多等候約10分鐘，不為等山景犧牲下午路程。</span></div><div class="detail-row"><span class="detail-label">最晚離開：</span><span>11:55必須回到停車場。回程前整理鞋底泥水、將濕雨衣放入獨立袋，避免車內地板及其他行李受潮。</span></div>
+        <div class="map-row"><span class="detail-label">地圖：</span><span class="link-wrap"><a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Lake%20Matheson%20Car%20Park" target="_blank" rel="noopener noreferrer">停車場</a><a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Jetty%20Viewpoint%20Lake%20Matheson" target="_blank" rel="noopener noreferrer">Jetty Viewpoint</a><a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Reflection%20Island%20Lake%20Matheson" target="_blank" rel="noopener noreferrer">Reflection Island</a></span></div>
+      </div>
+    </article>
+    
+    <article class="timeline-card" id="stop-4">
+      <div class="timeline-head">
+        <div class="time-block"><span class="eyebrow">時間</span><strong>11:55–12:05</strong></div>
+        <div class="activity-block"><span class="eyebrow">行程</span><h3>Lake Matheson → Fox Glacier 鎮</h3></div>
+        <div class="drive-block"><span class="eyebrow">車程／距離</span><div>約8–10分<br>5–6 km</div></div>
+      </div>
+      <div class="timeline-body">
+        <div class="detail-row"><span class="detail-label">路線：</span><span>由 Lake Matheson Road 原路返回 Cook Flat Road，再進入 Fox Glacier 鎮中心。雨天注意轉彎處視線及濕滑路面。</span></div><div class="detail-row"><span class="detail-label">停車：</span><span>優先停在 Fox Glacier Store 或鎮中心正式停車位，不臨停在主路車道。到鎮上後先確認油量，再決定是否加油，避免用餐後才發現需要繞回。</span></div>
+        <div class="map-row"><span class="detail-label">地圖：</span><span class="link-wrap"><a class="map-link" href="https://www.google.com/maps/dir/?api=1&amp;origin=Lake%20Matheson%20Car%20Park&amp;destination=Fox%20Glacier%20Store%2040%20Main%20Road%20Fox%20Glacier&amp;travelmode=driving" target="_blank" rel="noopener noreferrer">行車導航</a><a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Fox%20Glacier%20Store%2040%20Main%20Road%20Fox%20Glacier" target="_blank" rel="noopener noreferrer">Fox Glacier Store</a></span></div>
+      </div>
+    </article>
+    
+    <article class="timeline-card" id="stop-5">
+      <div class="timeline-head">
+        <div class="time-block"><span class="eyebrow">時間</span><strong>12:05–12:50</strong></div>
+        <div class="activity-block"><span class="eyebrow">行程</span><h3>午餐、補給及油量確認</h3></div>
+        <div class="drive-block"><span class="eyebrow">車程／距離</span><div>—</div></div>
+      </div>
+      <div class="timeline-body">
+        <div class="detail-row"><span class="detail-label">午餐：</span><span>控制在45分鐘內，優先選擇可以快速完成、方便帶走或不需久候的餐點；不要因排隊或臨時尋找餐廳延後12:50出發。</span></div><div class="detail-row"><span class="detail-label">補給清單：</span><span>至少補足兩人下午飲水、晚餐或備用食物、隔日早餐、乾糧及熱飲需要；Haast 選擇較少，晚間不要完全依賴臨時採買。</span></div><div class="detail-row"><span class="detail-label">超市原則：</span><span>本段沒有順路大型超市，不為 PAK&#x27;nSAVE、New World、Four Square 或 Woolworths 額外繞路；使用鎮上順路商店即可。</span></div><div class="detail-row"><span class="detail-label">油量：</span><span>若油量不足以安心完成 Fox Glacier → Haast 偏遠路段，於離鎮前補足；油量充裕則不必為追求特定油價繞路。12:45開始回車，12:50準時出發。</span></div>
+        <div class="map-row"><span class="detail-label">地圖：</span><span class="link-wrap"><a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Fox%20Glacier%20Store%2040%20Main%20Road%20Fox%20Glacier" target="_blank" rel="noopener noreferrer">補給位置</a></span></div>
+      </div>
+    </article>
+    
+    <article class="timeline-card" id="stop-6">
+      <div class="timeline-head">
+        <div class="time-block"><span class="eyebrow">時間</span><strong>12:50–13:35</strong></div>
+        <div class="activity-block"><span class="eyebrow">行程</span><h3>Fox Glacier → Bruce Bay</h3></div>
+        <div class="drive-block"><span class="eyebrow">車程／距離</span><div>約40–45分<br>38–42 km</div></div>
+      </div>
+      <div class="timeline-body">
