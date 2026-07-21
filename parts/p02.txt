@@ -1,0 +1,60 @@
+    .check-item input { width: 18px; height: 18px; margin-top: 3px; accent-color: var(--blue); }
+    .stay { background: linear-gradient(180deg, #f7fafc, #eef4f7); border: 1px solid #d9e3e9; border-radius: 14px; padding: 17px; }
+    .stay h3 { margin: 0 0 6px; color: var(--blue); }
+    .footer { text-align: center; color: var(--muted); font-size: .9rem; padding: 24px 10px 0; }
+    .back-top { display: inline-block; margin-top: 12px; text-decoration: none; font-weight: 750; }
+
+    @media (max-width: 760px) {
+      .page { width: min(100% - 18px, 1180px); margin-top: 9px; }
+      .hero { border-radius: 16px; padding: 22px 19px; }
+      section { border-radius: 14px; padding: 17px 14px; }
+      .toc { margin: 10px 0; border-radius: 12px; }
+      .nav-callout { align-items: stretch; flex-direction: column; }
+      .timeline-head { grid-template-columns: 1fr 1fr; }
+      .activity-block { grid-column: 1 / -1; grid-row: 1; border-left: 0 !important; border-bottom: 1px solid var(--line); }
+      .time-block { grid-column: 1; grid-row: 2; }
+      .drive-block { grid-column: 2; grid-row: 2; border-left: 1px solid var(--line) !important; }
+      .detail-row, .map-row { grid-template-columns: 1fr; gap: 1px; margin: 12px 0; }
+      .detail-label { color: var(--blue); }
+      .timeline-body { padding: 13px 14px 15px; }
+      .quick-actions .button { width: 100%; }
+    }
+
+    @media print {
+      body { background: white; }
+      .page { width: 100%; margin: 0; }
+      .toc, .quick-actions, .back-top { display: none; }
+      .hero { color: var(--ink); background: white; box-shadow: none; border: 1px solid var(--line); }
+      .summary { border-color: var(--line); background: var(--pale); }
+      .summary strong { color: var(--blue); }
+      section, .timeline-card { box-shadow: none; break-inside: avoid; }
+      a { color: #000; text-decoration: underline; }
+    }
+  </style>
+</head>
+<body id="top">
+  <main class="page">
+    <header class="hero">
+      <h1>紐西蘭明日行程提醒</h1>
+      <div class="date">2026/07/22（三）｜Franz Josef 法蘭士約瑟夫 → Haast 哈斯特</div>
+      <div class="summary"><strong>今日主軸：</strong>08:45起床，10:00前退房；上午先到 Lake Matheson 把握觀賞 Aoraki／Mount Cook 與 Mount Tasman 的機會，中午回 Fox Glacier 午餐、補給及確認油量，下午依序停靠 Bruce Bay、Knights Point、Ship Creek 與 Haast Beach，約17:15入住 Heartland Hotel Haast。全日約170 km，純駕車約3小時至3小時15分；Thunder Creek Falls 留到隔日。</div>
+      <div class="quick-actions">
+        <a class="button" href="https://www.google.com/maps/dir/?api=1&amp;origin=Wild%20Kea%20Lodge%20Franz%20Josef%209%20Cron%20Street&amp;destination=Heartland%20Hotel%20Haast&amp;travelmode=driving&amp;waypoints=Lake%20Matheson%20Car%20Park|Fox%20Glacier%20Store%2040%20Main%20Road%20Fox%20Glacier|Bruce%20Bay%20New%20Zealand|Knights%20Point%20Lookout%20New%20Zealand|Ship%20Creek%20Tauparikaka%20New%20Zealand|Haast%20Beach%20New%20Zealand" target="_blank" rel="noopener noreferrer">開啟全日多點導航</a>
+        <a class="button secondary" href="https://www.journeys.nzta.govt.nz/highway-conditions" target="_blank" rel="noopener noreferrer">查看 NZTA 即時路況</a>
+      </div>
+    </header>
+
+    <nav class="toc" aria-label="頁面目錄">
+      <a href="#weather">天氣道路</a><a href="#nav">導航總覽</a><a href="#timeline">詳細時間軸</a><a href="#supplies">補給行李</a><a href="#risks">風險縮減</a><a href="#checklist">勾選清單</a><a href="#stay">住宿</a>
+    </nav>
+
+    <section id="weather">
+      <h2>一、天氣與道路</h2>
+      <ul class="notice-list"><li>Fox Glacier 約6–14°C；Haast 約8–13°C。白天以多雲、局部短暫陣雨為主，傍晚後降雨機率較高。低海拔暫無明顯降雪訊號。</li><li>SH6 仍可能出現濕滑彎道、低雲、積水、單線橋與低光。雨勢變大時降低速度、加長跟車距離，不為追行程超車；任何停靠都使用正式停車區，不停在狹窄路肩。</li></ul>
+      <p><strong>出發前及離開 Fox Glacier 前各查看一次：</strong> <a href="https://www.journeys.nzta.govt.nz/highway-conditions" target="_blank" rel="noopener noreferrer">NZTA Highway Conditions 即時路況</a></p>
+    </section>
+
+    <section id="nav">
+      <h2>二、導航總覽</h2>
+      <div class="nav-callout">
+        <p><strong>全日多點導航：</strong><br>Franz Josef → Lake Matheson → Fox Glacier → Bruce Bay → Knights Point → Ship Creek → Haast Beach → Heartland Hotel Haast</p>
